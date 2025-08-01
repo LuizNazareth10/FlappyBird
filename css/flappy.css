@@ -8,7 +8,23 @@
     src: url("fonts/Pixel.ttf");
 }
 
+h1{
+    text-align: center;
+    font-family: Pixel;
+}
+.rodape {
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+    font-family: Pixel;
+    margin-left: 50px;
+}
 
+.rodape a{
+    color: #fff;
+    text-decoration: none;
+    font-family: Pixel;
+}
 
 .wm-flappy {
     position: relative;
